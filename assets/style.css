@@ -1,0 +1,12 @@
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+}
+
+h1, h2, h3 {
+    font-weight: 700;
+}
+
+[data-testid="stMetricValue"] {
+    font-size: 2rem;
+}
